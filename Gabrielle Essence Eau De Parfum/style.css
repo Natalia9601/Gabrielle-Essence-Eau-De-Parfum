@@ -1,0 +1,113 @@
+body {
+  margin: 0;
+  font-family:"Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  background-color: #f2eae2;
+  color:  #1c232b;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.card {
+  display: flex;
+  max-width: 600px;
+  width: 100%;
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.media {
+  flex: 1 1 50%;
+  min-width: 0;
+}
+
+.img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.content {
+  flex: 1 1 50%;
+  min-width: 0;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.category {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: #a5b3ec;
+}
+
+.title {
+  margin: 0;
+  font-family:(--font-serif, "Fraunces", serif);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #1b2f45;
+}
+
+.description {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: #7282c5;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.current {
+  font-family: var(--font-serif, "Fraunces", serif);
+  font-size: 32px;
+  font-weight: 700;
+  color: #14a872;
+}
+
+.price-old {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4b5b99;
+  text-decoration: line-through;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #3d8168;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color:#1a4032;
+}
